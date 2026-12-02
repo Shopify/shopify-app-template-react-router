@@ -68,10 +68,12 @@
     "@shopify/plugin-cloudflare"
   ],
   "overrides": {
+    "@graphql-tools/batch-execute@10": "10.3.1",
     "p-map": "^4.0.0",
     "qs": "^6.16.0"
   },
   "resolutions": {
+    "@graphql-tools/batch-execute": "10.3.1",
     "qs": "^6.16.0"
   },
   "pnpm": {
