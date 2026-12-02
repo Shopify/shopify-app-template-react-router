@@ -21,7 +21,7 @@
   },
   "type": "module",
   "engines": {
-    "node": ">=22.18"
+    "node": ">=22.15"
   },
   "dependencies": {
     "@prisma/client": "^6.16.3",
@@ -40,7 +40,7 @@
     "vite-tsconfig-paths": "^5.1.4"
   },
   "devDependencies": {
-    "@shopify/api-codegen-preset": "^1.2.0",
+    "@shopify/api-codegen-preset": "^2.0.0",
     "@shopify/polaris-types": "^2.0.0",
     "@types/eslint": "^9.6.1",
     "@types/node": "^22.18.8",
@@ -68,12 +68,16 @@
     "@shopify/plugin-cloudflare"
   ],
   "overrides": {
-    "@graphql-tools/batch-execute": "^11.0.0",
+    "@graphql-tools/batch-execute@10": "10.3.1",
+    "@graphql-tools/delegate@12": "12.3.2",
+    "@graphql-tools/wrap@11": "11.2.4",
     "p-map": "^4.0.0",
     "qs": "^6.16.0"
   },
   "resolutions": {
-    "@graphql-tools/batch-execute": "^11.0.0",
+    "@graphql-tools/batch-execute": "10.3.1",
+    "@graphql-tools/delegate": "12.3.2",
+    "@graphql-tools/wrap": "11.2.4",
     "qs": "^6.16.0"
   }
 }
