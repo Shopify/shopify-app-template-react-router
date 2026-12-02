@@ -1,7 +1,7 @@
 # @shopify/shopify-app-template-react-router
 
 ## 2026.12.02
-- Update the Shopify API codegen preset to v2 and pin its GraphQL tooling to use `@graphql-tools/batch-execute` 10.3.1. The template now requires Node.js 22.15 or later.
+- Pin `@graphql-tools/batch-execute` to 10.3.1 for fresh app installs.
 
 ## 2026.10.21
 - Update `@shopify/shopify-app-react-router` to v4, which loads Polaris web components 2.x (`polaris-2.js`) by default. New apps render with the Admin Next look. To stay on Polaris 1.x, pass `polarisUrl="https://cdn.shopify.com/shopifycloud/polaris-1.js"` to both `AppProvider` and `shopifyApp`.
