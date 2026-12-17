@@ -27,7 +27,7 @@ export default function Auth() {
 
   return (
     <>
-      <script src="https://cdn.shopify.com/shopifycloud/polaris.js" />
+      <script src="https://cdn.shopify.com/shopifycloud/polaris-2.js" />
       <s-page>
         <Form method="post">
         <s-section heading="Log in">
