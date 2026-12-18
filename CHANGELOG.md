@@ -1,5 +1,8 @@
 # @shopify/shopify-app-template-react-router
 
+## 2026.12.18
+- Require Node.js 22.20 or later on the 22.x line, or Node.js 24.5 or later, as `main-cli` does since [#323](https://github.com/Shopify/shopify-app-template-react-router/pull/323). These are the first releases built on OpenSSL 3.5, so the app's TLS connections can use post-quantum key exchange (`X25519MLKEM768`). Node.js 22.12 to 22.19, 23.x and 24.0 to 24.4 are no longer accepted.
+
 ## 2026.12.17
 - Update `@shopify/shopify-app-react-router` to v4.0.7 and `@shopify/shopify-app-session-storage-prisma` to v11.0.7. Apps created from this branch got v3, which hasn't had a release since v4 shipped, so they missed every fix since. v4 loads Polaris web components 2.x (`polaris-2.js`) by default, so new apps render with the Admin Next look. To stay on Polaris 1.x, pass `polarisUrl="https://cdn.shopify.com/shopifycloud/polaris-1.js"` to both `AppProvider` and `shopifyApp`, and load `polaris-1.js` in `app/routes/auth.login/route.tsx`.
 - Load `polaris-2.js` on the login page so it matches the rest of the app.
